@@ -2,7 +2,7 @@
 <p align="center">
 <a href="https://rentry.co/fictionslayer">rntry</a>ㅤ<a href="https://fuminori.atabook.org/">ata</a>ㅤ<a href="https://pronouns.cc/@fuminori">prns</a></p>
 
-<p align="center">><img width="374" height="249" alt="monogatari-araragi" src="https://github.com/user-attachments/assets/819dbf1d-eb14-4f79-befa-b20a4553c620" /></p>
+<p align="center"><img width="374" height="249" alt="monogatari-araragi" src="https://github.com/user-attachments/assets/819dbf1d-eb14-4f79-befa-b20a4553c620" /></p>
 
 
 <p align="center">
